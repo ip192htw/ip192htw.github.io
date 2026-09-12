@@ -1,5 +1,5 @@
 export const PROFILE_DATA = {
-  name: "1234",
+  name: "張築峰",
   title: "Full-Stack Engineer & Product Builder",
   location: "Taipei",
   bio: "I build web products from idea to production.",
